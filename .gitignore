@@ -1,0 +1,9 @@
+data/ucf101/videos/
+data/ucf101/UCF101.rar
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env/
+*.log
+.DS_Store
